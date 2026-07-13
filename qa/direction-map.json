@@ -1,0 +1,130 @@
+[
+  {
+    "index": 0,
+    "direction": "N",
+    "angle_degrees_clockwise_from_up": 0.0,
+    "row": 9,
+    "column": 0,
+    "opaque_pixels": 15839
+  },
+  {
+    "index": 1,
+    "direction": "NNE",
+    "angle_degrees_clockwise_from_up": 22.5,
+    "row": 9,
+    "column": 1,
+    "opaque_pixels": 15595
+  },
+  {
+    "index": 2,
+    "direction": "NE",
+    "angle_degrees_clockwise_from_up": 45.0,
+    "row": 9,
+    "column": 2,
+    "opaque_pixels": 15233
+  },
+  {
+    "index": 3,
+    "direction": "ENE",
+    "angle_degrees_clockwise_from_up": 67.5,
+    "row": 9,
+    "column": 3,
+    "opaque_pixels": 14990
+  },
+  {
+    "index": 4,
+    "direction": "E",
+    "angle_degrees_clockwise_from_up": 90.0,
+    "row": 9,
+    "column": 4,
+    "opaque_pixels": 14789
+  },
+  {
+    "index": 5,
+    "direction": "ESE",
+    "angle_degrees_clockwise_from_up": 112.5,
+    "row": 9,
+    "column": 5,
+    "opaque_pixels": 14656
+  },
+  {
+    "index": 6,
+    "direction": "SE",
+    "angle_degrees_clockwise_from_up": 135.0,
+    "row": 9,
+    "column": 6,
+    "opaque_pixels": 14527
+  },
+  {
+    "index": 7,
+    "direction": "SSE",
+    "angle_degrees_clockwise_from_up": 157.5,
+    "row": 9,
+    "column": 7,
+    "opaque_pixels": 14301
+  },
+  {
+    "index": 8,
+    "direction": "S",
+    "angle_degrees_clockwise_from_up": 180.0,
+    "row": 10,
+    "column": 0,
+    "opaque_pixels": 16367
+  },
+  {
+    "index": 9,
+    "direction": "SSW",
+    "angle_degrees_clockwise_from_up": 202.5,
+    "row": 10,
+    "column": 1,
+    "opaque_pixels": 15834
+  },
+  {
+    "index": 10,
+    "direction": "SW",
+    "angle_degrees_clockwise_from_up": 225.0,
+    "row": 10,
+    "column": 2,
+    "opaque_pixels": 15413
+  },
+  {
+    "index": 11,
+    "direction": "WSW",
+    "angle_degrees_clockwise_from_up": 247.5,
+    "row": 10,
+    "column": 3,
+    "opaque_pixels": 15477
+  },
+  {
+    "index": 12,
+    "direction": "W",
+    "angle_degrees_clockwise_from_up": 270.0,
+    "row": 10,
+    "column": 4,
+    "opaque_pixels": 15160
+  },
+  {
+    "index": 13,
+    "direction": "WNW",
+    "angle_degrees_clockwise_from_up": 292.5,
+    "row": 10,
+    "column": 5,
+    "opaque_pixels": 14769
+  },
+  {
+    "index": 14,
+    "direction": "NW",
+    "angle_degrees_clockwise_from_up": 315.0,
+    "row": 10,
+    "column": 6,
+    "opaque_pixels": 14781
+  },
+  {
+    "index": 15,
+    "direction": "NNW",
+    "angle_degrees_clockwise_from_up": 337.5,
+    "row": 10,
+    "column": 7,
+    "opaque_pixels": 15029
+  }
+]

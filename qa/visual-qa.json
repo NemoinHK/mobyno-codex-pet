@@ -1,0 +1,6 @@
+{
+  "visual_qa": "pass",
+  "qa_note": "All nine standard animation rows preserve Mobyno's identity and state semantics; the repaired leftward gait is fragment-free; all sixteen v2 look frames are uniformly scaled and progress clockwise from N through NNW.",
+  "repair_rows": ["running-left", "look-directions-upper"],
+  "repair_notes": "Regenerated running-left after mirror-slot fragments and regenerated the upper viewing-direction strip after scale drift."
+}
